@@ -2,43 +2,22 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grand Theft Auto: Hashtag City</title>
+    <title>Mini GTA – HTML5 Canvas Demo</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <canvas id="gameCanvas"></canvas>
-    <div id="ui">
-        <div id="hud">
-            <div id="health"><span>♥</span><div id="healthBar"><div id="healthFill"></div></div></div>
-            <div id="armor"><span>⬜</span><div id="armorBar"><div id="armorFill"></div></div></div>
-            <div id="money">$<span id="moneyValue">0</span></div>
-            <div id="wanted"><span id="stars"></span></div>
-            <div id="weapon">🔫 <span id="weaponName">Pistol</span> <span id="ammo">∞</span></div>
-            <div id="vehicle">🚗 <span id="vehicleName">On Foot</span></div>
-        </div>
-        <div id="minimap"></div>
-        <div id="messages"></div>
-        <div id="mission">MISSION: <span id="missionText">Explore the city</span></div>
-        <div id="controls">WASD/Arrows: Move | Space: Shoot/Attack | Enter: Enter Vehicle | Shift: Run | 1-4: Weapons | M: Map</div>
+
+    <!-- Simple HUD -->
+    <div id="hud">
+        <div>Health: <span id="health">100</span></div>
+        <div>Money: $<span id="money">0</span></div>
+        <div>Weapon: <span id="weapon">Pistol</span></div>
+        <div>Ammo: <span id="ammo">∞</span></div>
+        <div>Vehicle: <span id="vehicle">On foot</span></div>
+        <div id="message"></div>
     </div>
-    <div id="pauseMenu" class="hidden">
-        <h2>PAUSED</h2>
-        <button id="resumeBtn">Resume</button>
-        <button id="restartBtn">Restart</button>
-        <button id="quitBtn">Quit to Menu</button>
-    </div>
-    <div id="startMenu">
-        <h1>GRAND THEFT AUTO: HASHTAG CITY</h1>
-        <p>Top-Down Open World Action</p>
-        <button id="startBtn">START GAME</button>
-        <div class="credits">Built by Namra (Hashtag AI)</div>
-    </div>
-    <div id="gameOver" class="hidden">
-        <h2>WASTED</h2>
-        <p>You died. Money lost: $<span id="lostMoney">0</span></p>
-        <button id="retryBtn">RETRY</button>
-    </div>
+
     <script src="game.js"></script>
 </body>
 </html>
